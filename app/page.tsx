@@ -54,6 +54,7 @@ export default function Home() {
             <h1>Créez, partagez et analysez vos questionnaires</h1>
             <p className="lead">
               Quizzo vous aide à concevoir des quiz en quelques minutes et à suivre les résultats en temps réel.
+              Votre questionnaire prêt en 5 minutes
             </p>
             <div className="hero-actions">
               <a className="btn btn-primary" href="#commencer">Créer un questionnaire</a>
